@@ -1,106 +1,41 @@
-## Hi there 👋
+## TECHNICAL SKILLS
 
-Hi, I'm Avanti Chouknis 👋
-AI & Machine Learning | Data Science | Software Quality Assurance | Product Innovation
-Computer Science graduate pursuing M.Tech in Artificial Intelligence & Data Science at Pimpri Chinchwad College of Engineering, Pune.
+### 01. Programming Languages
 
-Interested in developing practical technology solutions through Artificial Intelligence, Machine Learning, Data Analytics, Natural Language Processing, and Software Quality Engineering.
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=python,java,js,mysql&theme=dark](https://skillicons.dev/icons?i=python,java,js,mysql\&theme=dark)" height="42" /> \</p>
 
-My experience includes software testing, product evaluation, technical research, customer-centric problem solving, and innovation, with an interest in applying data-driven approaches to real-world challenges.
+`Python` · `Java` · `SQL` · `JavaScript`
 
-🛠️ Technical Skills & Tech Stack
+### 02. Artificial Intelligence & Machine Learning
 
-Programming Languages
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=tensorflow,sklearn&theme=dark](https://skillicons.dev/icons?i=tensorflow,sklearn\&theme=dark)" height="42" /> \</p>
 
-Python
+`Machine Learning` · `Deep Learning` · `Convolutional Neural Networks (CNN)` · `Natural Language Processing (NLP)` · `Computer Vision` · `YOLOv8` · `Image Classification` · `TF-IDF` · `Model Evaluation`
 
-Java
+### 03. Data Science & Analytics
 
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=python,mysql&theme=dark](https://skillicons.dev/icons?i=python,mysql\&theme=dark)" height="42" /> \</p>
 
-Data Science & Analytics
+`Pandas` · `NumPy` · `Data Cleaning` · `Data Preprocessing` · `Exploratory Data Analysis (EDA)` · `Statistical Analysis` · `Data Visualization` · `Business Analytics` · `Data Interpretation` · `Profitability Analysis`
 
-Python
+### 04. Software Testing & Quality Assurance
 
-Excel
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=selenium&theme=dark](https://skillicons.dev/icons?i=selenium\&theme=dark)" height="42" /> \</p>
 
-Visualization
+`Manual Testing` · `Functional Testing` · `Mobile Application Testing` · `Regression Testing` · `Test Case Design` · `Defect Identification` · `Bug Tracking` · `Test Execution` · `Quality Assurance` · `Product Validation`
 
-Software Testing & Quality Assurance
+**Tools:** `Selenium` · `Jira`
 
-Jira
+### 05. Development & Engineering Tools
 
-Regression Testing
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,flask,mongodb&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,flask,mongodb\&theme=dark)" height="42" />
+\</p>
 
-Android/Website Testing
+`Git` · `GitHub` · `VS Code` · `Jupyter Notebook` · `Google Colab` · `Flask` · `MongoDB`
 
+---
 
+### AREAS OF INTEREST
 
-
-🚀 Featured Projects
-01. Smart Parking Space Detection
-Computer Vision | Deep Learning | CNN | Image Classification
-
-CNN-based image classification system to identify available and occupied parking spaces.
-- Image preprocessing, dataset preparation, and normalization.
-- Convolutional Neural Network (CNN) architecture and model training.
-- Model evaluation using accuracy, precision, recall, F1-score, and confusion matrix.
-Technologies: Python, TensorFlow, CNN, Google Colab
-02. Customer Support Ticket Classification
-Natural Language Processing | Machine Learning | Text Classification
-
-Machine learning-based system for automated categorization of customer support tickets.
-- Text preprocessing and feature extraction using TF-IDF.
-- Classification using Logistic Regression, Support Vector Machine (SVM), and other ML algorithms.
-- Model comparison, performance evaluation, and visualization.
-Technologies: Python, Pandas, Scikit-learn, NLP, TF-IDF
-03. Sales Data Analytics Dashboard
-Data Analytics | Business Intelligence | Exploratory Data Analysis
-
-Interactive analysis of sales performance and business profitability.
-- Data cleaning, preprocessing, and transformation.
-- Sales, revenue, profit, and profit margin analysis.
-- Category, product, regional, and time-based performance analysis.
-- Interactive dashboard and business insights.
-Technologies: Python, Pandas, Data Visualization
-04. Fruit & Nutrition Detection
-Computer Vision | Object Detection | YOLOv8
-
-Research project involving fruit identification and nutritional information through object detection.
-- Image-based fruit detection.
-- Integration of YOLOv8 with a Flask application.
-- Model evaluation and practical application of computer vision.
-Technologies: Python, YOLOv8, Flask
-
-💼 Professional Experience & Research
-Software Quality Assurance & Product Operations
-- Mobile application testing and functional validation.
-- Software quality assurance and defect identification.
-- Product evaluation, issue tracking, and resolution coordination.
-- Customer feedback analysis and product improvement.
-- Cross-functional coordination between technical and business teams.
-Technology Research & Patent Innovation
-- Co-inventor of two granted patents.
-- Research and innovation focused on practical technology solutions.
-- Requirements analysis, system workflows, feasibility, accessibility, and user-centric design.
-
-🎓 Education
-M.Tech – Artificial Intelligence & Data Science
-Pimpri Chinchwad College of Engineering, Pune
-
-B.Tech – Computer Science & Engineering
-D. Y. Patil College of Engineering | 2024
-
-🤝 Let's Connect
-Email: avantichouknis.work@gmail.com
-
-
-<p align="center">
-  <i>Exploring technology. Analyzing data. Creating meaningful solutions.</i>
-</p>
-
-
-
-
-
-
-Show less
+`Artificial Intelligence` · `Data Science` · `Machine Learning` · `Software Quality Engineering` · `Product Innovation` · `Technology Research`
