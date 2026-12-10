@@ -1,41 +1,43 @@
-## TECHNICAL SKILLS
+\<!-- Animated Introduction -->
 
-### 01. Programming Languages
+\<div align="center">
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=python,java,js,mysql&theme=dark](https://skillicons.dev/icons?i=python,java,js,mysql\&theme=dark)" height="42" /> \</p>
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=25&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Hi%2C+I](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=25\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=650\&lines=Hi%2C+I)'m+Avanti+Chouknis+%F0%9F%91%8B;AI+%26+Data+Science+Enthusiast;Exploring+Intelligent+Solutions+Through+Technology" alt="Typing SVG" />
 
-`Python` · `Java` · `SQL` · `JavaScript`
+### AI & Data Science | Machine Learning | Software Quality Engineering
 
-### 02. Artificial Intelligence & Machine Learning
-
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=tensorflow,sklearn&theme=dark](https://skillicons.dev/icons?i=tensorflow,sklearn\&theme=dark)" height="42" /> \</p>
-
-`Machine Learning` · `Deep Learning` · `Convolutional Neural Networks (CNN)` · `Natural Language Processing (NLP)` · `Computer Vision` · `YOLOv8` · `Image Classification` · `TF-IDF` · `Model Evaluation`
-
-### 03. Data Science & Analytics
-
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=python,mysql&theme=dark](https://skillicons.dev/icons?i=python,mysql\&theme=dark)" height="42" /> \</p>
-
-`Pandas` · `NumPy` · `Data Cleaning` · `Data Preprocessing` · `Exploratory Data Analysis (EDA)` · `Statistical Analysis` · `Data Visualization` · `Business Analytics` · `Data Interpretation` · `Profitability Analysis`
-
-### 04. Software Testing & Quality Assurance
-
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=selenium&theme=dark](https://skillicons.dev/icons?i=selenium\&theme=dark)" height="42" /> \</p>
-
-`Manual Testing` · `Functional Testing` · `Mobile Application Testing` · `Regression Testing` · `Test Case Design` · `Defect Identification` · `Bug Tracking` · `Test Execution` · `Quality Assurance` · `Product Validation`
-
-**Tools:** `Selenium` · `Jira`
-
-### 05. Development & Engineering Tools
-
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,flask,mongodb&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,flask,mongodb\&theme=dark)" height="42" />
-\</p>
-
-`Git` · `GitHub` · `VS Code` · `Jupyter Notebook` · `Google Colab` · `Flask` · `MongoDB`
+\</div>
 
 ---
 
-### AREAS OF INTEREST
+### Hello
 
-`Artificial Intelligence` · `Data Science` · `Machine Learning` · `Software Quality Engineering` · `Product Innovation` · `Technology Research`
+I'm a Computer Science graduate currently pursuing **M.Tech in Artificial Intelligence & Data Science** at **PCCOE, Pune**.
+
+I’m interested in the intersection of **AI, Machine Learning, Data Science, and Software Engineering** — exploring how data and intelligent technologies can address real-world challenges.
+
+- 🎓 M.Tech in Artificial Intelligence & Data Science
+- 🧠 Exploring Machine Learning, Deep Learning & Data Analytics
+- 🔍 Interested in Software Quality Engineering and Product Validation
+- 💡 Co-inventor of **2 granted patents**
+- 📚 Always learning, experimenting, and expanding my technical knowledge
+
+### ⚙️ Tech Interests
+
+\<div align="center">
+
+\<img src="[https://skillicons.dev/icons?i=python,java,mysql,tensorflow,sklearn,git,github,vscode,flask,mongodb&theme=dark](https://skillicons.dev/icons?i=python,java,mysql,tensorflow,sklearn,git,github,vscode,flask,mongodb\&theme=dark)" />
+
+\</div>
+
+**Focus Areas**
+
+`Artificial Intelligence` · `Machine Learning` · `Deep Learning` · `Data Science` · `NLP` · `Computer Vision` · `Data Analytics` · `Software Testing`
+
+---
+
+\<div align="center">
+
+**Curiosity drives learning. Technology turns ideas into possibilities.**
+
+\</div>
